@@ -6,6 +6,14 @@ import MapView from "./components/MapView";
 import ProjectList from "./components/ProjectList";
 import WhatIfSimulator from "./components/WhatIfSimulator";
 const API_BASE_URL = "https://citysync-56rj.onrender.com";
+// inside components/Dashboard.js, MapView.js, etc.
+import { API_BASE_URL } from "../config";
+
+useEffect(() => {
+  fetch(`${API_BASE_URL}/analytics`)
+    .then((res) => res.json())
+    .then((data) => setData(data));
+}, []);
 const NAV_ITEMS = [
   { to: "/", label: "Dashboard", icon: "grid", end: true },
   { to: "/map", label: "City Map", icon: "map" },
