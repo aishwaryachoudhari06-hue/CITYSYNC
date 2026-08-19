@@ -5,7 +5,7 @@ import Dashboard from "./components/Dashboard";
 import MapView from "./components/MapView";
 import ProjectList from "./components/ProjectList";
 import WhatIfSimulator from "./components/WhatIfSimulator";
-const API_BASE_URL = "https://citysync-56rj.onrender.com";
+
 // inside components/Dashboard.js, MapView.js, etc.
 import { API_BASE_URL } from "../config";
 
