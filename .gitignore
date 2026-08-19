@@ -1,0 +1,10 @@
+# Backend
+backend/citysync.db
+backend/__pycache__/
+backend/.venv/
+*.pyc
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
